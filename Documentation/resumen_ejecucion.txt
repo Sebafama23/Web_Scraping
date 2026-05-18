@@ -1,0 +1,39 @@
+
+========================================
+RESUMEN DE LIMPIEZA CON MASTER DINÁMICO
+Cuit's en Master/Fallidos (Ya procesados): 15831
+Sobrevivientes pasados a Segmentación (Cola Activa): 1226730
+========================================
+
+========================================
+RESUMEN SEGMENTACIÓN (FRACCIONAMIENTO PARA SCRAPER)
+========================================
+PROVINCIA                      | REGISTROS VIVOS
+------------------------------------------------
+CIUDAD AUTONOMA BUENOS AIRES   | 506447         
+BUENOS AIRES                   | 252743         
+CORDOBA                        | 91388          
+SANTA FE                       | 87698          
+MENDOZA                        | 52985          
+TUCUMAN                        | 22864          
+SALTA                          | 19820          
+ENTRE RIOS                     | 18967          
+CHACO                          | 18092          
+RIO NEGRO                      | 16041          
+CORRIENTES                     | 15704          
+MISIONES                       | 14576          
+SAN JUAN                       | 13993          
+NEUQUEN                        | 13639          
+CHUBUT                         | 13504          
+SAN LUIS                       | 12459          
+SANTIAGO DEL ESTERO            | 11752          
+JUJUY                          | 9016           
+LA PAMPA                       | 8331           
+TIERRA DEL FUEGO               | 6066           
+SANTA CRUZ                     | 5728           
+LA RIOJA                       | 5520           
+FORMOSA                        | 5447           
+CATAMARCA                      | 3921           
+------------------------------------------------
+TOTAL GENERAL DE LA COLA       | 1226701        
+========================================

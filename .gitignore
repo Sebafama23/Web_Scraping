@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+
+# Directorios de datos y resultados
+data/*
+!data/**/.gitkeep
+!data/raw/
+data/raw/*
+!data/raw/preprocessing/
+data/raw/preprocessing/*
+!data/raw/preprocessing/numeracion_geografica.csv
+!data/raw/preprocessing/registro-nacional-sociedades-20260116.zip
+
+# Logs y control
+stop.flag
+Documentation/*.log
+Documentation/logs_errores_scrapeo.txt
+Reporte/dataframe_dashboard.csv
+
+# Mac OS
+.DS_Store

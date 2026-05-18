@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+playwright
+pyTelegramBotAPI
+python-dotenv
+fake-useragent
